@@ -1,4 +1,4 @@
-name = "whatstrix-biz-api"
+name = "whatstrixpro"
 main = "worker.js"
 compatibility_date = "2026-12-01"
 
