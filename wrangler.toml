@@ -2,6 +2,9 @@ name = "whatstrixpro"
 main = "worker.js"
 compatibility_date = "2026-12-01"
 
+[assets]
+directory = "."
+
 [[d1_databases]]
 binding = "DB"
 database_name = "whatstrix-biz-d1"
