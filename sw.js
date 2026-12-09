@@ -2,8 +2,8 @@
    built into index.html, so nothing else needs to be cached. Bump VERSION whenever
    you change any file. Chat traffic (WebRTC and the PeerJS signaling socket) never
    goes through the cache. */
-const VERSION = 'whatstrix-v3';
-const SHELL = ['./', './index.html', './manifest.json', './config.js', './icon.svg', './logo.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+const VERSION = 'whatstrix-biz-v6';
+const SHELL = ['./', './index.html', './manifest.json', './config.js', './cf-sync.js', './auth.js', './superadmin.html', './icon.svg', './logo.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   // one missing file must not break the install

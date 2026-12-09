@@ -1,0 +1,8 @@
+name = "whatstrix-biz-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "whatstrix-biz-d1"
+database_id = "f8a5a64a-e855-41ad-be49-1d93acf37a50"
